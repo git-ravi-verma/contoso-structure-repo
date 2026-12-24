@@ -1,0 +1,8 @@
+# Demonstration problem: second environment YAML stored with notebooks.
+name: contoso-experiment
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - scikit-learn==1.4.2
+      - pandas>=2.1
