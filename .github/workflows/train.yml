@@ -1,0 +1,12 @@
+name: Synthetic training structure demonstration
+on:
+  workflow_dispatch:
+jobs:
+  show-paths:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Illustrate legacy environment configuration path
+        run: |
+          echo 'This is a synthetic structure exercise; no ML training is run.'
+          test -f src/training-env.yml
