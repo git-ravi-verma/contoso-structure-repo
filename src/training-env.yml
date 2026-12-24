@@ -1,0 +1,8 @@
+# Demonstration problem: environment YAML mixed with source code.
+name: contoso-training
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - scikit-learn>=1.4
+      - pandas==2.2.2
